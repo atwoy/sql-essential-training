@@ -1,0 +1,8 @@
+/*
+CREATED BY: ALEX TWOY
+CREATED DATE: 12/30/2025
+DESCRIPTION: Deleting Views
+*/
+
+DROP VIEW
+	V_AverageTotal

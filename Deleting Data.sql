@@ -1,0 +1,10 @@
+/*
+CREATED BY: ALEX TWOY
+CREATED DATE: 12/31/2025
+DESCRIPTION: DML | Deleting Data
+*/
+
+DELETE FROM
+	Artist
+WHERE
+	ArtistId = 276
